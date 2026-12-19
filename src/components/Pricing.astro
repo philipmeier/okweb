@@ -335,7 +335,7 @@ const showSubscriptions = featureGates.subscriptions;
                       </span>
                     </div>
                     <a
-                      href="/signup/index.html"
+                      href="/signup"
                       class={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap ${
                         pack.popular
                           ? "bg-[var(--accent)] text-[#0c0d10] hover:opacity-95"
@@ -359,7 +359,7 @@ const showSubscriptions = featureGates.subscriptions;
                   What Your Credits Create &middot; Sample Model Rates
                 </span>
               </div>
-              <a href="/pricing/index.html#rates" class="text-xs text-[var(--accent)] font-semibold hover:underline shrink-0">
+              <a href="/pricing#rates" class="text-xs text-[var(--accent)] font-semibold hover:underline shrink-0">
                 Full Model Rate Card &rarr;
               </a>
             </div>
@@ -382,7 +382,7 @@ const showSubscriptions = featureGates.subscriptions;
               <span>
                 <strong>Free team collaboration:</strong> Invite co-directors, editors &amp; client reviewers at $0/seat and assign per-project credit caps.
               </span>
-              <a href="/pricing/index.html#calculator" class="text-[var(--text-primary)] hover:text-[var(--accent)] font-semibold whitespace-nowrap shrink-0">
+              <a href="/pricing#calculator" class="text-[var(--text-primary)] hover:text-[var(--accent)] font-semibold whitespace-nowrap shrink-0">
                 Estimate Project Credits &rarr;
               </a>
             </div>
@@ -394,7 +394,7 @@ const showSubscriptions = featureGates.subscriptions;
     <!-- Optional Referral Callout (Only when referralProgram gate is true) -->
     {featureGates.referralProgram && (
       <div class="mt-8 reveal">
-        <a href="/features/referral-program/index.html" class="p-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-card)] hover:border-[var(--accent)] transition-colors flex items-start gap-3.5 group">
+        <a href="/features/referral-program" class="p-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-card)] hover:border-[var(--accent)] transition-colors flex items-start gap-3.5 group">
           <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center font-bold shrink-0 text-sm">3%</span>
           <div>
             <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">Referral Program &middot; Powered by Tolt</div>
@@ -430,7 +430,7 @@ const showSubscriptions = featureGates.subscriptions;
           <a href="mailto:sales@10zebra.com?subject=Studio%20%26%20Enterprise%20Inquiry" class="btn btn-primary" id={`${idPrefix}-enterprise-contact`}>
             Talk to Production Sales
           </a>
-          <a href="/demo/index.html" class="btn btn-ghost" id={`${idPrefix}-enterprise-demo`}>
+          <a href="/demo" class="btn btn-ghost" id={`${idPrefix}-enterprise-demo`}>
             Book 1-on-1 Demo
           </a>
         </div>
@@ -441,19 +441,19 @@ const showSubscriptions = featureGates.subscriptions;
     {showFooterLinks && (
       <div class="mt-12 text-center reveal space-y-3">
         <div class="flex flex-wrap items-center justify-center gap-4 text-sm font-semibold">
-          <a href="/pricing/index.html#calculator" class="text-[var(--accent)] hover:underline inline-flex items-center gap-1.5">
+          <a href="/pricing#calculator" class="text-[var(--accent)] hover:underline inline-flex items-center gap-1.5">
             <span>Interactive Credit Estimator &amp; Model Rate Card</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
           <span class="text-[var(--border-strong)] hidden sm:inline">&middot;</span>
-          <a href="/pricing/index.html#top-ups" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] inline-flex items-center gap-1.5">
+          <a href="/pricing#top-ups" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] inline-flex items-center gap-1.5">
             <span>View Never-Expiring Top-Up Packs</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
           {showSubscriptions && (
             <>
               <span class="text-[var(--border-strong)] hidden sm:inline">&middot;</span>
-              <a href="/pricing/index.html#comparison" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] inline-flex items-center gap-1.5">
+              <a href="/pricing#comparison" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] inline-flex items-center gap-1.5">
                 <span>Full Feature Comparison Matrix</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -462,7 +462,7 @@ const showSubscriptions = featureGates.subscriptions;
         </div>
         <p class="text-xs text-[var(--text-muted)]">
           Producing at studio scale or need pooled enterprise infrastructure?{" "}
-          <a href="/pricing/index.html#enterprise" class="text-[var(--text-secondary)] hover:text-[var(--accent)] underline">
+          <a href="/pricing#enterprise" class="text-[var(--text-secondary)] hover:text-[var(--accent)] underline">
             Explore Studio &amp; Enterprise options
           </a>
         </p>

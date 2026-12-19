@@ -162,7 +162,7 @@ const showSubscriptions = featureGates.subscriptions;
             </div>
           </div>
 
-          <a href="/signup/index.html" id="calc-cta" class="btn btn-primary btn-full py-2.5 text-xs font-bold uppercase tracking-wider">
+          <a href="/signup" id="calc-cta" class="btn btn-primary btn-full py-2.5 text-xs font-bold uppercase tracking-wider">
             Start Free &amp; Test This Volume
           </a>
         </div>
@@ -233,7 +233,7 @@ const showSubscriptions = featureGates.subscriptions;
         if (calcCost) calcCost.textContent = "$14 Pay-As-You-Go";
         if (calcCta) {
           calcCta.textContent = "Start Free with 200 Credits";
-          calcCta.setAttribute("href", "/signup/index.html");
+          calcCta.setAttribute("href", "/signup");
         }
       } else if (totalCredits <= 2600) {
         if (calcPlanBadge) calcPlanBadge.textContent = "Director Pack ($42)";
@@ -241,7 +241,7 @@ const showSubscriptions = featureGates.subscriptions;
         if (calcCost) calcCost.textContent = "$42 Pay-As-You-Go";
         if (calcCta) {
           calcCta.textContent = "Start Free — Top Up Anytime";
-          calcCta.setAttribute("href", "/signup/index.html");
+          calcCta.setAttribute("href", "/signup");
         }
       } else if (totalCredits <= 8200) {
         if (calcPlanBadge) calcPlanBadge.textContent = "Producer Pack ($140)";
@@ -249,7 +249,7 @@ const showSubscriptions = featureGates.subscriptions;
         if (calcCost) calcCost.textContent = "$140 Pay-As-You-Go";
         if (calcCta) {
           calcCta.textContent = "Start Free — Top Up Anytime";
-          calcCta.setAttribute("href", "/signup/index.html");
+          calcCta.setAttribute("href", "/signup");
         }
       } else {
         if (calcPlanBadge) calcPlanBadge.textContent = "Multi-Pack / Custom Volume";
@@ -269,7 +269,7 @@ const showSubscriptions = featureGates.subscriptions;
       if (calcCost) calcCost.textContent = "$0/mo + top-ups";
       if (calcCta) {
         calcCta.textContent = "Start Free with 200 Credits";
-        calcCta.setAttribute("href", "/signup/index.html");
+        calcCta.setAttribute("href", "/signup");
       }
     } else if (totalCredits <= 1500) {
       if (calcPlanBadge) calcPlanBadge.textContent = "Maker Plan";
@@ -277,7 +277,7 @@ const showSubscriptions = featureGates.subscriptions;
       if (calcCost) calcCost.textContent = "$29/mo";
       if (calcCta) {
         calcCta.textContent = "Start Maker Plan";
-        calcCta.setAttribute("href", "/signup/index.html?plan=maker");
+        calcCta.setAttribute("href", "/signup?plan=maker");
       }
     } else if (totalCredits <= 4500) {
       if (calcPlanBadge) calcPlanBadge.textContent = "Director Plan";
@@ -285,7 +285,7 @@ const showSubscriptions = featureGates.subscriptions;
       if (calcCost) calcCost.textContent = "$79/mo";
       if (calcCta) {
         calcCta.textContent = "Start Director Plan";
-        calcCta.setAttribute("href", "/signup/index.html?plan=director");
+        calcCta.setAttribute("href", "/signup?plan=director");
       }
     } else {
       if (calcPlanBadge) calcPlanBadge.textContent = "Studio / Custom Volume";

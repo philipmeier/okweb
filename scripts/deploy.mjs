@@ -123,6 +123,7 @@ if (!skipBuild) {
   console.log(`\n[1/3] 🛠️  Building Astro site for ${target.name}...`);
   runCommand('npx', ['astro', 'build'], {
     SITE_URL: target.siteUrl,
+    GCS_INDEX_LINKS: 'true',
   });
 } else {
   console.log('\n[1/3] ⏭️  Skipping Astro build (--skip-build)');

@@ -55,8 +55,8 @@ function gcsBucketIndexLinks() {
 
 // https://astro.build/config
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://mid-10z-dev-1.storage.googleapis.com',
-  integrations: [gcsBucketIndexLinks()],
+  site: process.env.SITE_URL || 'https://10zebra.com',
+  integrations: process.env.GCS_INDEX_LINKS === 'true' ? [gcsBucketIndexLinks()] : [],
   vite: {
     plugins: [tailwindcss()],
     // Dev server runs in WSL against /mnt/d — inotify misses edits made from

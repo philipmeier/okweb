@@ -54,8 +54,9 @@ export const GET: APIRoute = async () => {
     const postDate = post.data.pubDate
       ? new Date(post.data.pubDate).toISOString().split('T')[0]
       : today;
+    const slug = ((post as { slug?: string }).slug || post.id || '').replace(/\.md$/, '');
     return {
-      url: `/blog/${post.slug}`,
+      url: `/blog/${slug}`,
       priority: '0.7',
       changefreq: 'monthly',
       lastmod: postDate,

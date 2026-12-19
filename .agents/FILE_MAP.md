@@ -8,7 +8,10 @@ This document provides a complete architectural breakdown of all files, data cat
 
 | File | Purpose |
 | :--- | :--- |
-| `astro.config.mjs` | Astro configuration (integrations, Vite/Tailwind setup, build output settings). |
+| `astro.config.mjs` | Astro configuration (integrations, Vite/Tailwind setup, `site` defaulting to `https://10zebra.com`, opt-in `GCS_INDEX_LINKS=true` bucket link rewriter). |
+| `Dockerfile` | Multi-stage Cloud Run container build (`node:22-alpine` builder &rarr; `nginx:1.27-alpine` runtime listening on `${PORT}` / `8080`). |
+| `nginx.conf` | Cloud Run Nginx server config with host-aware `10zebra.dev` / `*.run.app` noindex protection, clean URL routing (`try_files`), legacy `/index.html` 301 redirects, gzip, `/_astro/` immutable caching, and `/healthz`. |
+| `.dockerignore` | Docker build context exclusions (`.git`, `node_modules`, `dist`, `.astro`, `.agents`, `scripts`, logs) while preserving `src/content/blog/*.md`. |
 | `package.json` | Project dependencies (`astro`, `@tailwindcss/vite`, etc.) and npm scripts (`dev`, `build`, `preview`, `sync:models`, `sync:app`). |
 | `tsconfig.json` | TypeScript compiler configuration for Astro. |
 | `src/content.config.ts` | Astro Content Collections schema definition. Defines the `blog` collection (`glob` loader over `./src/content/blog/**/*.md`) with Zod validation (`title`, `description`, `pubDate`, `updatedDate`, `author`, `authorRole`, `authorAvatar`, `image`, `imageAlt`, `category`, `tags`, `featured`, `draft`). |

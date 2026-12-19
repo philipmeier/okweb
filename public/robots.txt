@@ -1,6 +1,10 @@
 # robots.txt for 10zebra.com
+# Note: On non-production hosts (e.g. 10zebra.dev, *.run.app), nginx.conf
+# overrides /robots.txt with "Disallow: /" and adds X-Robots-Tag: noindex, nofollow.
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Dedicated AI Search & Answer Engine Crawlers (AEO)
 User-agent: GPTBot
@@ -23,10 +27,6 @@ Allow: /
 
 User-agent: Cohere-ai
 Allow: /
-
-# Disallow internal build artifacts and APIs
-Disallow: /_astro/
-Disallow: /api/
 
 # Sitemaps & LLM Context Files
 Sitemap: https://10zebra.com/sitemap.xml
